@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Imágenes - S3</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🖼️ Galería de Imágenes S3</h1>
+    
+    <div class="upload-section">
+      <h2>📤 Subir Imagen</h2>
+      <form class="upload-form" id="uploadForm">
+        <input type="file" id="fileInput" required>
+        <button type="submit" id="uploadBtn">Subir Imagen</button>
+      </form>
+      <div id="message"></div>
+    </div>
+    
+    <div class="upload-section">
+      <h2>🖼️ Galería</h2>
+      <button onclick="loadImages()">🔄 Actualizar Galería</button>
+      <div id="gallery" class="gallery"></div>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
